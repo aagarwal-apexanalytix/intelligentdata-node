@@ -1,0 +1,36 @@
+{
+  "name": "@intelligentdata/sdk",
+  "version": "0.1.0",
+  "description": "Node.js SDK for the Intelligent Data API by apexanalytix",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "api",
+    "validation",
+    "enrichment",
+    "sanctions",
+    "intelligent-data",
+    "apexanalytix"
+  ],
+  "author": "apexanalytix <support@apexanalytix.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apexanalytix/intelligentdata-node"
+  },
+  "homepage": "https://portal.smartvmapi.com",
+  "devDependencies": {
+    "typescript": "~5.7.0"
+  }
+}
